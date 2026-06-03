@@ -1,5 +1,7 @@
 
 ## Entrega Módulo 1
+|Nombre|LinkCV|
+|:---|:--:|
 |Rodriguez Iván|[CV](https://github.com/user-attachments/files/26255585/ModernCV_and_Cover_Letter_Template.pdf)|
 ## Entrega Resumen en OVERLEAF 
 
